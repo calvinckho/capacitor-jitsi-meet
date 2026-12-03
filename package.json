@@ -33,6 +33,9 @@
     "swiftlint": "^2.0.0",
     "typescript": "^5.9.3"
   },
+  "overrides": {
+    "tar": "^8.0.0"
+  },
   "files": [
     "dist/",
     "ios/",
